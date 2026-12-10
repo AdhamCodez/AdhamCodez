@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on anything
 - 📫 How to reach me Email: adhamdimo1@gmail.com
 - 😄 Pronouns: He/Him
-- ⚡ Fun fact: I am ...
+
 
 <!---
 AdhamCodez/AdhamCodez is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
